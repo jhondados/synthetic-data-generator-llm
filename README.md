@@ -1,5 +1,7 @@
 # 🎲 Synthetic Data Generator (LLM-Powered)
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/synthetic-data-generator-llm/
+
 [![Privacy](https://img.shields.io/badge/Privacy-LGPD%2FGDPR-blue)](.) [![Fidelity](https://img.shields.io/badge/Statistical%20Fidelity-98.4%25-green)](.) [![Datasets](https://img.shields.io/badge/Datasets%20Generated-2.8M-orange)](.)
 
 > Generate **statistically faithful synthetic datasets** using LLMs + GANs + copulas. **98.4% fidelity** vs original data. LGPD/GDPR compliant. Supports tabular, text, time-series and multimodal data.
